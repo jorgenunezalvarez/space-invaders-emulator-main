@@ -1,0 +1,4 @@
+build
+.vscode
+sound/*.wav
+roms/space-invaders/invaders.*
